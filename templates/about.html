@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Project</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(
+                rgba(0, 0, 0, 0.7),
+                rgba(0, 0, 0, 0.7)
+            ),
+            url("{{ url_for('static', filename='about.jpg') }}");
+            background-size: cover;
+            background-position: center;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            padding: 45px;
+            max-width: 1000px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 30px;
+            color: #00e5ff;
+        }
+
+        h2 {
+            font-size: 22px;
+            margin-top: 30px;
+            color: #ffca28;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #e0e0e0;
+        }
+
+        ul {
+            margin-left: 20px;
+            line-height: 1.8;
+        }
+
+        li {
+            font-size: 16px;
+        }
+
+        .btn-home {
+            margin-top: 35px;
+            display: block;
+            text-align: center;
+        }
+
+        .btn-home button {
+            padding: 14px 35px;
+            font-size: 16px;
+            border-radius: 30px;
+            border: none;
+            background: linear-gradient(135deg, #03a9f4, #0288d1);
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-home button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📘 About the Project</h1>
+
+    <p>
+        🧬 <b>Deep Learning-Based System for Detecting Liver Tumors in CT Scan Images for Medical Diagnostics</b> 
+        is an AI-powered healthcare diagnostic solution designed to automatically detect liver abnormalities, 
+        particularly <b>Hepatic Steatosis (Fatty Liver)</b>, using CT imaging data.
+    </p>
+
+    <h2>🎯 Project Objective</h2>
+    <p>
+        The main objective of this system is to assist radiologists and medical practitioners by providing 
+        automated liver tissue analysis from CT scans. It reduces diagnostic time, enhances accuracy, and 
+        helps in early disease detection for improved treatment outcomes.
+    </p>
+
+    <h2>🧠 Technologies Used</h2>
+    <ul>
+        <li>🤖 <b>Deep Learning (CNN - Convolutional Neural Networks)</b> for image classification</li>
+        <li>🩺 <b>CT Scan Imaging</b> for liver pathology detection</li>
+        <li>🐍 <b>Python</b> for AI model integration</li>
+        <li>🔥 <b>TensorFlow & Keras</b> for model training and prediction</li>
+        <li>🌐 <b>Flask</b> for web-based medical DICOM/CT image upload</li>
+        <li>🗄️ <b>SQLite3</b> for user authentication and medical records</li>
+    </ul>
+
+    <h2>⚙️ Working Principle</h2>
+    <p>
+        The system processes user-uploaded CT scan images by normalizing and analyzing them using a 
+        trained convolutional neural network. The model classifies the liver condition as either 
+        <b>Hepatic Steatosis</b> or <b>Healthy</b> and provides:
+        <br>✔ Prediction Result<br>
+        ✔ Confidence Score<br>
+        ✔ Medical Remedy Suggestions
+    </p>
+
+    <h2>🏥 Healthcare Applications</h2>
+    <ul>
+        <li>🔬 Early detection of fatty liver disease</li>
+        <li>📈 Clinical decision support for radiologists</li>
+        <li>📊 Medical research and liver health analytics</li>
+        <li>🏥 Hospital diagnostic automation</li>
+    </ul>
+
+    <h2>💡 Advantages</h2>
+    <ul>
+        <li>✔ Faster diagnosis compared to manual processing</li>
+        <li>✔ Supports early detection & preventive care</li>
+        <li>✔ User-friendly and secure web interface</li>
+        <li>✔ Integrates easily with hospital management systems</li>
+    </ul>
+
+    <div class="btn-home">
+        <a href="/"><button>🏠 Return Home</button></a>
+    </div>
+
+</div>
+
+</body>
+</html>
